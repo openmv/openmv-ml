@@ -1,0 +1,23 @@
+# Datasets, recordings and generated data stay local, see README.md.
+datasets/
+data/
+recordings/
+captures/
+renders/
+logs/
+models/
+calib/
+calib_smudge/
+noise/
+blog/
+
+*.npz
+*.npy
+*.mat
+*.h5
+*.tflite
+*.zip
+*.rar
+
+__pycache__/
+venv/
