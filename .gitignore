@@ -11,6 +11,8 @@ calib/
 calib_smudge/
 noise/
 blog/
+# Clones of upstream code.
+upstream/
 
 *.npz
 *.npy

@@ -15,6 +15,7 @@ themselves live in the firmware's `lib/models/`.
 | `depth_sr/tmf8829/` | ams-OSRAM TMF8829 depth super-resolution | 48x32 -> 192x128 | NYU Depth v2 |
 | `object_detection/` | YOLOX-Nano person and 80-class detectors | 256x256 RGB -> boxes | COCO |
 | `object_tracking/` | NanoTrack V3 single object tracker | 127x127 template and 255x255 search crops -> 15x15 scores and boxes | Released weights, converted and calibrated on OTB-100 |
+| `optical_flow/` | NanoFlowNet and NanoFlowNet-s dense optical flow | two 160x112 gray frames -> flow and expected error per 4x4 cell | AutoFlow, TartanAir |
 
 The three super-resolution models have the same design. The network runs at the
 sensor's resolution on the NPU and predicts, for each output pixel, blend
