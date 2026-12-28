@@ -4,6 +4,7 @@ data/
 recordings/
 captures/
 renders/
+runs/
 logs/
 models/
 calib/
@@ -16,6 +17,7 @@ blog/
 *.mat
 *.h5
 *.tflite
+*.pt
 *.zip
 *.rar
 
