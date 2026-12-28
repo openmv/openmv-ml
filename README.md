@@ -14,13 +14,16 @@ themselves live in the firmware's `lib/models/`.
 | `depth_sr/vl53l9cx/` | ST VL53L9CX | 54x42 -> 216x168 | Hypersim |
 | `depth_sr/tmf8829/` | ams-OSRAM TMF8829 | 48x32 -> 192x128 | NYU Depth v2 |
 
-All three are super-resolution models with the same design. The network runs
+These three are super-resolution models with the same design. The network runs
 at the sensor's resolution on the NPU and predicts, for each output pixel, blend
 weights over the 3x3 neighboring input pixels (convex upsampling, as in RAFT).
 The output is a weighted average of the measured values, computed on the CPU
 with `ml.convex_upsample()`, so it never invents temperatures or distances that
 weren't measured. The training data is degraded to match each sensor's measured
 noise and blur.
+
+`object_detection/` trains the YOLOX-Nano person and 80-class detectors on COCO, and
+has its own requirements.
 
 ## Setup
 
@@ -38,6 +41,7 @@ sources, and follow their terms and citation requests.
 | Tau2-101 (FLIR Tau2, 640x512) | `thermal_sr` | [CIDIS, ESPOL](https://www.cidis.espol.edu.ec/es/content/dataset-far-infrared-images) | None published, cite the paper |
 | Hypersim | `depth_sr/vl53l9cx` | [apple/ml-hypersim](https://github.com/apple/ml-hypersim) | CC BY-SA 3.0 |
 | NYU Depth v2 (labeled set) | `depth_sr/tmf8829` | [NYU](https://cs.nyu.edu/~fergus/datasets/nyu_depth_v2.html) | None stated, cite the paper |
+| COCO 2017 | `object_detection` | [COCO](https://cocodataset.org) | Annotations CC BY 4.0, images under their Flickr terms |
 
 The sensor recordings used for the noise models and for testing are not
 included either.

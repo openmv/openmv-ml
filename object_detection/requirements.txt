@@ -1,0 +1,7 @@
+torch==2.16.0
+torchvision
+torchao==0.18.0
+litert-torch==0.12.0
+libreyolo==1.9.0
+pycocotools
+pillow
