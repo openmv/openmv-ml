@@ -19,3 +19,14 @@ Run the scripts with `python -I <script>`, in the shared environment (see ../REA
   - `prep.py`, `train.py`: training data and training.
   - `models/tmf8829_sr.tflite`: the shipped model, `models/experiments/`: earlier designs.
   - `experiments/`: the scripts and logs of earlier designs.
+
+## Datasets
+
+Not included. Download them from their sources, and follow their terms and citation requests.
+
+| Dataset | Source | License |
+|---|---|---|
+| Hypersim | [apple/ml-hypersim](https://github.com/apple/ml-hypersim) | CC BY-SA 3.0 |
+| NYU Depth v2 (labeled set) | [NYU](https://cs.nyu.edu/~fergus/datasets/nyu_depth_v2.html) | None stated, cite the paper |
+
+The sensor recordings used for the noise models and for testing are not included either.

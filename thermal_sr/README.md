@@ -11,6 +11,17 @@ Run the scripts with `python -I <script>`, in the shared environment (see ../REA
 - `analyze_noise.py`, `analyze_blur.py`: measure the noise and the blur, for the simulator.
 - `recordings/`: the recordings, `NNN.npz`.
 
+## Datasets
+
+Not included. Download them from their sources, and follow their terms and citation requests.
+
+| Dataset | Source | License |
+|---|---|---|
+| PBVS thermal SR (FLIR FC-6320, 640x480) | [CIDIS, ESPOL](https://www.cidis.espol.edu.ec/es/content/dataset-lr-mr-hr-far-infrared-image) | None published, cite the paper |
+| Tau2-101 (FLIR Tau2, 640x512) | [CIDIS, ESPOL](https://www.cidis.espol.edu.ec/es/content/dataset-far-infrared-images) | None published, cite the paper |
+
+The Lepton recordings used for the noise model and for testing are not included either.
+
 ## Collecting data
 
 ### Setup

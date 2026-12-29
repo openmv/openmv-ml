@@ -61,3 +61,11 @@ score it again:
     python evaluate.py <coco> person_n6.tflite 0 0
 
 The last argument of `evaluate.py` is the class, leave it out to score all 80.
+
+## Datasets
+
+Not included. Download them from their sources, and follow their terms and citation requests.
+
+| Dataset | Source | License |
+|---|---|---|
+| COCO 2017 | [COCO](https://cocodataset.org) | Annotations CC BY 4.0, images under their Flickr terms |
