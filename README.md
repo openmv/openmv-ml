@@ -25,6 +25,9 @@ noise and blur.
 `object_detection/` trains the YOLOX-Nano person and 80-class detectors on COCO, and
 has its own requirements.
 
+`object_tracking/` converts the released NanoTrack V3 single object tracker to the
+two int8 models the camera runs, and has its own requirements, see its README.
+
 ## Setup
 
 The scripts were run with Python 3.12, TensorFlow 2.18 and Keras 3, in one

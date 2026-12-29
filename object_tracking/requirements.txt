@@ -1,0 +1,13 @@
+torch==2.16.0
+numpy==1.26.4
+tensorflow==2.18.1
+tf_keras==2.18.0
+onnx==1.17.0
+onnx2tf==1.28.8
+onnx_graphsurgeon
+onnxruntime
+sng4onnx
+psutil
+ai_edge_litert
+opencv-python-headless
+yacs
